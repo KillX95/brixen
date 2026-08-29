@@ -1,31 +1,44 @@
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fvercel%2Fvercel%2Ftree%2Fmain%2Fexamples%2Fflask&demo-title=Flask%20API&demo-description=Use%20Flask%20API%20on%20Vercel%20with%20Serverless%20Functions%20using%20the%20Python%20Runtime.&demo-url=https%3A%2F%2Fvercel-plus-flask.vercel.app%2F&demo-image=https://assets.vercel.com/image/upload/v1669994600/random/python.png)
+# BRIXEN AI Assistant
 
-# Flask + Vercel
+**MarianINC** — Assistant IA personnel de type Jarvis.
 
-This example shows how to use Flask on Vercel with Serverless Functions using the [Python Runtime](https://vercel.com/docs/concepts/functions/serverless-functions/runtimes/python).
-
-## Demo
-
-https://vercel-plus-flask.vercel.app/
-
-## How it Works
-
-This example uses the Web Server Gateway Interface (WSGI) with Flask to handle requests on Vercel with Serverless Functions.
-
-## Running Locally
+## Installation
 
 ```bash
-npm i -g vercel
-python -m venv .venv
-source .venv/bin/activate
-uv sync  # or alternatively pip install flask gunicorn
-gunicorn main:app
+cd Brixen
+pip install -r requirements.txt
+python app.py
 ```
 
-Your Flask application is now available at `http://localhost:3000`.
+Ou double-cliquez sur `start.bat`.
 
-## One-Click Deploy
+## Configuration
 
-Deploy the example using [Vercel](https://vercel.com?utm_source=github&utm_medium=readme&utm_campaign=vercel-examples):
+Éditez `config.py` pour :
+- **AI_PROVIDER** : `ollama` (recommandé, local), `openai`, ou `local`
+- **OLLAMA_MODEL** : modèle Ollama (défaut : `llava` pour vision)
+- **OPENAI_API_KEY** : clé API OpenAI si besoin
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fvercel%2Fvercel%2Ftree%2Fmain%2Fexamples%2Fflask&demo-title=Flask%20API&demo-description=Use%20Flask%20API%20on%20Vercel%20with%20Serverless%20Functions%20using%20the%20Python%20Runtime.&demo-url=https%3A%2F%2Fvercel-plus-flask.vercel.app%2F&demo-image=https://assets.vercel.com/image/upload/v1669994600/random/python.png)
+## Fonctionnalités
+
+| Fonction | Description |
+|----------|-------------|
+| 💬 Chat | Conversation textuelle avec l'IA |
+| 🎤 Voix | Commande vocale (Web Speech API) |
+| 🔊 TTS | Réponses vocales automatiques |
+| 🔍 Recherche | Recherche web intégrée |
+| 🖼️ Images | Envoi et analyse d'images |
+| 📁 Fichiers | Création, lecture, modification, suppression |
+| 🌐 Web | Recherche et navigation |
+
+## Raccourcis clavier
+
+- **Entrée** : Envoyer le message
+- **Maj+Entrée** : Nouvelle ligne
+- **Glisser-déposer** : Envoyer une image
+
+## Stack
+
+- **Backend** : Python, Flask
+- **Frontend** : HTML5, CSS3, JavaScript vanilla
+- **Design** : Interface futuriste cyan/noir
